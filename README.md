@@ -1,1 +1,1 @@
-# Machine Learning Project CyberTron
+# GenAI project
